@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Facts</title>
+    <head>
+        <title>Facts</title>
+        <link rel="stylesheet" href="style.css">
+        <style>
+           
+           body {
+    text-align: center;
+}
+
+           body {
+    background-color: rgb(255, 253, 120);
+}
+            .fact-card {
+                background: rgb(255, 253, 120);
+                padding: 20px;
+                border-radius: 10px;
+                transition: 0.0s;
+                color: rgb(0, 0, 0);
+            }
+
+            nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+}
+
+nav a {
+    color: rgb(0, 0, 0);
+    margin-left: 15px;
+    text-decoration: none;
+}
+nav a {
+    color: rgb(0, 0, 0);
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #ff0000;
+}
+
+nav a.active {
+    color: #ff0000;
+    border-bottom: 2px solid #ff0000;
+}
+
+.content-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 40px;
+}
+    
+        </style>
+    
+</head>
+<body>
+   
+    
+    <nav>
+        <h2 class ="logo">RandomFacts</h2>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="facts.html">Facts</a>
+            <a href="gallery.html">Gallary</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>   
+    </nav>
+
+    <section class="facts-container">
+        <div class="fact-card">
+            <h3>Did you know?</h3>
+            <p>Honey never spoil. Jars found in tombs are still edible.</p>
+        </div>
+
+        <div class="fact-card">
+            <h3>Did you know?</h3>
+            <p>Octopuses have three hearts and blue blood.</p>
+        <div>   
+        
+        <div class="fact-card">
+            <h3>Did you know?</h3>
+            <p>Bananas are technically berries, but strawberries are not.</p>
+        <div> 
+            
+        <div class="fact-card">  
+            <h3>Did you know?</h3>
+            <p>Sharks existed before trees by millions of years.</p>
+        <div> 
+      
+        <div class="fact-card"> 
+            <h3>Did you know?</h3>
+            <p>Sloths can hold their breath longer than dolphins.</p>
+        <div>
+
+        <div class="fact-card">
+            <h3>Did you know?</h3>
+            <p>There are more stars in space than grains of sand on Earth.</p>
+        <div>   
+
+        </section>
+
+            <section class="random-section">
+
+                <button onclick="showFact()">Show Me a Random Fact</button>
+
+            </section>
+        <script>
+            function showFact() {
+                const facts = [
+                    "Water can boil and freeze at the same time.",
+                    "Wombats have cube-shaped poop.",
+                    "Your stomach gets a new lining every few days.",
+                    "A day on Venus is longer than a year on Venus.",
+                    "Butterflies taste with their feet."
+                ];
+            
+                let random = Math.floor(Math.random() * facts.length);
+                alert(facts[random]);
+            }
+            </script>
+    </body>
+</html>
+
+
+
+
+            
